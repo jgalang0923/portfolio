@@ -74,6 +74,6 @@ export const portfolioData = {
     }
   ],
   contactEmail: "joshuagalang8@gmail.com",
-  github: "hachiko008",
+  github: "jgalang0923",
   linkedin: "https://www.linkedin.com/in/galangjoshua/"
 };
