@@ -133,15 +133,15 @@ export default function Home({ portfolioData: propPortfolioData }) {
                   className={`font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 ${darkMode ? 'bg-indigo-400 text-gray-900 hover:bg-indigo-300' : 'bg-gray-200 text-gray-800 hover:bg-gray-300'}`}
                 >
                   View Portfolio
-                </a>
-                <a
+                </a> 
+                {/* <a
                   href="https://drive.google.com/file/d/1upEzGSWpVNyQ52FWHwWvdSN715hlkGLX/view?usp=drive_link"
                   className={`font-bold py-3 px-6 rounded-full shadow-lg transition duration-300 ${darkMode ? 'bg-gray-700 text-gray-100 hover:bg-gray-600' : 'bg-gray-300 text-gray-800 hover:bg-gray-400'}`}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
                   Download Resume
-                </a>
+                </a> */}
               </div>
             </div>
             {/* Profile Picture (using standard img tag) */}

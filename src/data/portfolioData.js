@@ -73,7 +73,6 @@ export const portfolioData = {
       background: "/images/3.webp",
     }
   ],
-  contactEmail: "joshuagalang8@gmail.com",
   github: "jgalang0923",
   linkedin: "https://www.linkedin.com/in/galangjoshua/"
 };
