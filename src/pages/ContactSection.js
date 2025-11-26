@@ -12,7 +12,7 @@ const ContactSection = ({ darkMode, portfolioData = {} }) => {
       <div className="text-center text-lg text-gray-700 dark:text-gray-300">
         <p className="mb-2 flex items-center justify-center">
           <img
-            src="https://img.icons8.com/fluency/48/new-post.png"
+            //src="https://img.icons8.com/fluency/48/new-post.png"
             alt="Email icon"
             className="w-6 h-6 mr-2"
             onError={(e) => { e.target.onerror = null; e.target.src = `https://placehold.co/24x24/CCCCCC/333333?text=E`; }} />
