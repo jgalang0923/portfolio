@@ -5,19 +5,19 @@ const ContactSection = ({ darkMode, portfolioData = {} }) => {
   const email = portfolioData?.contactEmail;
   const github = portfolioData?.github;
   const linkedin = portfolioData?.linkedin;
-  
+
   return (
     <section id="contact" className={`py-16 shadow-md rounded-lg mx-auto max-w-4xl mt-8 mb-12 px-6 lg:px-4 ${darkMode ? 'bg-gray-900' : 'bg-gray-100'}`}>
       <h2 className={`text-4xl font-bold text-center mb-8 ${darkMode ? 'text-indigo-400' : 'text-indigo-700'}`}>Get In Touch</h2>
       <div className="text-center text-lg text-gray-700 dark:text-gray-300">
-        <p className="mb-2 flex items-center justify-center">
+          {/* <p className="mb-2 flex items-center justify-center">
           <img
-            //src="https://img.icons8.com/fluency/48/new-post.png"
-            //alt="Email icon"
+            src="https://img.icons8.com/fluency/48/new-post.png"
+            alt="Email icon"
             className="w-6 h-6 mr-2"
             onError={(e) => { e.target.onerror = null; e.target.src = `https://placehold.co/24x24/CCCCCC/333333?text=E`; }} />
           <a href={`mailto:${portfolioData.contactEmail}`} className={`hover:underline ${darkMode ? 'text-indigo-400' : 'text-indigo-600'}`}>{portfolioData.contactEmail}</a>
-        </p>
+        </p>*/}
         <p className="mb-2 flex items-center justify-center">
           <img
             src="https://img.icons8.com/color/48/github--v1.png"
