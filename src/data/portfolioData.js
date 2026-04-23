@@ -25,6 +25,7 @@ export const portfolioData = {
       technologies: [
         { name: "Ubuntu", logo: "https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/96/external-ubuntu-is-a-free-and-open-source-linux-distribution-logo-shadow-tal-revivo.png" },
         { name: "CentOS", logo: "https://img.icons8.com/color/50/centos.png" },
+        { name: "Vercel", logo: "https://img.icons8.com/ios-filled/100/vercel.png" },
         { name: "Nginx", logo: "https://img.icons8.com/external-tal-revivo-shadow-tal-revivo/96/external-nginx-accelerates-content-and-application-delivery-improves-security-logo-shadow-tal-revivo.png"},
         { name: "Glassfish", logo: "https://upload.wikimedia.org/wikipedia/en/8/85/GlassFish_logo.svg"},
         { name: "Apache", logo: "https://img.icons8.com/external-tal-revivo-color-tal-revivo/50/external-apache-a-free-and-open-source-cross-platform-web-server-software-logo-color-tal-revivo.png"},
