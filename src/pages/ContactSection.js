@@ -10,7 +10,7 @@ const ContactSection = ({ darkMode, portfolioData = {} }) => {
     <section id="contact" className={`py-16 shadow-md rounded-lg mx-auto max-w-4xl mt-8 mb-12 px-6 lg:px-4 ${darkMode ? 'bg-gray-900' : 'bg-gray-100'}`}>
       <h2 className={`text-4xl font-bold text-center mb-8 ${darkMode ? 'text-indigo-400' : 'text-indigo-700'}`}>Get In Touch</h2>
       <div className="text-center text-lg text-gray-700 dark:text-gray-300">
-          {/* <p className="mb-2 flex items-center justify-center">
+          {/*   <p className="mb-2 flex items-center justify-center">
           <img
             src="https://img.icons8.com/fluency/48/new-post.png"
             alt="Email icon"
