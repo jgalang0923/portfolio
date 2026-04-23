@@ -13,7 +13,7 @@ const ContactSection = ({ darkMode, portfolioData = {} }) => {
         <p className="mb-2 flex items-center justify-center">
           <img
             //src="https://img.icons8.com/fluency/48/new-post.png"
-            alt="Email icon"
+            //alt="Email icon"
             className="w-6 h-6 mr-2"
             onError={(e) => { e.target.onerror = null; e.target.src = `https://placehold.co/24x24/CCCCCC/333333?text=E`; }} />
           <a href={`mailto:${portfolioData.contactEmail}`} className={`hover:underline ${darkMode ? 'text-indigo-400' : 'text-indigo-600'}`}>{portfolioData.contactEmail}</a>
